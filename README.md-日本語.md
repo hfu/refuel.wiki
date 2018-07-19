@@ -13,7 +13,7 @@ $ npm install
 
 ## 使い方
 ```console
-$ npm refuel 
+$ npm run refuel 
 $ tile-join -o experimental.mbtiles *.mbtiles
 ```
 tile-join を実行するためには [tippecanoe](https://github.com/mapbox/tippecanoe) をインストールしておく必要があります。
