@@ -1,3 +1,5 @@
+これは [README.md](https://github.com/hfu/refuel/blob/master/README.md) の日本語訳です。乖離が生じた場合には、常に英文版を優先してください。
+
 # refuel
 オンラインの GeoJSON タイルから、mokuroku.csv.gz を使ってベクトルタイルの mbtiles を作ります。
 
